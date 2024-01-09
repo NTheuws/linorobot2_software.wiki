@@ -12,11 +12,11 @@ All diagrams below are based on Teensy 4.0 microcontroller and GY85 IMU. Click t
 
 #### 1. GENERIC 2 IN
 
-![generic_2_in_connection](docs/generic_2_in_connection.png)
+![generic_2_in_connection](Generic-2-in)
 
 #### 2. GENERIC 1 IN
 
-![generic_1_in_connection](docs/generic_1_in_connection.png)
+![generic_1_in_connection](Generic-1-in)
 
 #### 3. BTS7960
 
