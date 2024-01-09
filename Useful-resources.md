@@ -8,4 +8,4 @@ Motor driver connection diagrams
 * BTS7960: https://github.com/NTheuws/linorobot2_hardware/blob/rolling/docs/bts7960_connection.png
 
 IMU connection
-* https://github.com/NTheuws/linorobot2_hardware/blob/rolling/docs/imu_connection.png
+* GY-85: https://github.com/NTheuws/linorobot2_hardware/blob/rolling/docs/imu_connection.png
