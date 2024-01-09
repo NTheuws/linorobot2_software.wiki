@@ -1,4 +1,6 @@
-## Robot types and orientation
+The wheels that will be used depend on the type of robot you want to use.
+
+## Robot types
 There are 3 different types of robots that're currently supported:
 - 2 Wheel drive (2WD), 2 wheels + 1/2 caster wheels
 - 4 Wheel drive (4WD), 4 wheels
