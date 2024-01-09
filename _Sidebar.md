@@ -12,11 +12,11 @@
    * [Robot body](Robot-body)
 * [Building the robot](https://github.com/NTheuws/linorobot2_software/wiki/Building-the-robot)
 * Software installation
+   * [Linux](Linux)
    * Linorobot2 package
    * Gazebo simulation
    * RVIZ configuration
 * [Hardware installation](Hardware-installation) 
-   * [Linux](Linux)
    * ROS2 and Linorobot2
 * Firmware
    * Robot settings
