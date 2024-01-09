@@ -1,7 +1,8 @@
 ### Table of contest
-* []()
-* []()
-
+* [Motor drivers connection](#motor-drivers-connection)
+* [IMU connection](#imu-connection)
+* [Depth/Laser sensor](#depth/laser-sensor)
+* [System Diagram](#system-diagram)
 
 Since every robot will be built using different hardware, it's impossible to create a step by step guide on how to wire up the robot from start to finish. As a way to help out with this process anyway, there will be examples available which use optional components. In case you're using the same parts, it'll be easier to follow these examples. If this isn't the case, find a datasheet of the hardware component(s) and compare it to the examples provided. This way it'll be easier to spot the differences and solve it.
 
