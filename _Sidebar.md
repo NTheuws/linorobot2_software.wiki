@@ -1,6 +1,6 @@
 * Introduction
 * [Required hardware](https://github.com/NTheuws/linorobot2_software/wiki/Required-hardware)
-   * [Wheels](#Wheels)
+   * [Wheels](Wheels)
    * Motor drivers
    * IMU
    * Laser sensor
