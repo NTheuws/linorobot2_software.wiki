@@ -31,7 +31,7 @@
 * [URDF](URDF)
    * [Define properties](Define-properties)
    * [Visualize URDF](Visualize-URDF)
-* [Quick-start](Quick-start)
+* [Quick-start](Quickstart)
    * [Booting robot](Booting-the-robot)
    * [Controlling robot](Controlling-the-robot)
    * [Creating map](Creating-a-map)
