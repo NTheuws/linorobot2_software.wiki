@@ -25,9 +25,9 @@
    * [Encoder check](Encoder-check)
    * [Create connection](Create-connection)
 * [Upload firmware](Upload-firmware)
-* Testing robot
-   * Driving around
-   * IMU data
+* [Testing robot](Testing-robot)
+   * [Driving around](Driving-around)
+   * [IMU data](IMU-data)
 * URDF
    * Define properties
    * Visualize URDF
