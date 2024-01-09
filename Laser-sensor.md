@@ -13,3 +13,6 @@ The supported options are:
 - *[Zed Mini](https://www.stereolabs.com/zed-mini) 
 
 Sensors marked with an asterisk are depth sensors. If a depth sensor is used as a laser sensor, the robot will have to convert the depth sensor's depth image to laser scans. It is prefered to use a laser sensor with a 360° view, meaning the ones listed above without the asterisk.
+
+### Required amount
+A single Laser sensor is required for the Linorobot2. 
