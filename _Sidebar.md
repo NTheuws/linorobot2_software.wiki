@@ -28,9 +28,9 @@
 * [Testing robot](Testing-robot)
    * [Driving around](Driving-around)
    * [IMU data](IMU-data)
-* URDF
-   * Define properties
-   * Visualize URDF
+* [URDF](URDF)
+   * [Define properties](Define-properties)
+   * [Visualize URDF](Visualize-URDF)
 * Quick-start
    * Booting robot
    * Controlling robot
