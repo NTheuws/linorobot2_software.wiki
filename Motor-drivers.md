@@ -1,5 +1,3 @@
-## Motor Drivers
-
 The motor drivers will be used by the micro controller to rotate the motors. 
 
 Supported Motor Drivers:
