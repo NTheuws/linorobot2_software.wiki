@@ -31,10 +31,10 @@
 * [URDF](URDF)
    * [Define properties](Define-properties)
    * [Visualize URDF](Visualize-URDF)
-* Quick-start
-   * [Booting robot](Booting-robot)
+* [Quick-start](Quick-start)
+   * [Booting robot](Booting-the-robot)
    * [Controlling robot](Controlling-the-robot)
-   * [Creating map](Creating-map)
+   * [Creating map](Creating-a-map)
    * [Autonomous navigation](Autonomous-navigation)
 * [Troubleshooting guide](Troubleshooting-guide)
 * [Developers](Developers)
