@@ -33,3 +33,9 @@ The arrows show the X and Y-axis for the Inertial Measurement Unit(IMU), this wi
 ![](https://github.com/NTheuws/linorobot2_hardware/blob/rolling/docs/mecanum_wheels_orientation.png)
 
 _Figure 1: Orientation of the robot_
+
+### Required amount:
+Depending on the choice you'll be needing a different amount of wheels:
+* 2WD: 2 wheels and 1 or 2 caster wheels.
+* 4WD: 4 wheels.
+* Mecanum: 4 mecanum wheels. 
