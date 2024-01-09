@@ -1,6 +1,6 @@
 To control the robot there are also 2 options available:
-1. [Keyboard](#keyboard-teleop)
-2. [Controller](#joystick)
+1. [Keyboard](#1-keyboard-teleop)
+2. [Controller](#2-joystick)
 
 ### 1. Keyboard Teleop
 Run [teleop_twist_keyboard](https://index.ros.org/r/teleop_twist_keyboard/) to control the robot using your keyboard:
