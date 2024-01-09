@@ -20,7 +20,7 @@ These are omnidirectional wheels, which uses rollers that're placed diagonally o
 
 ### Orientation
 
-[Figure 1](#figure-1) shows the top view of a robot. 
+Figure 1 shows the top view of a robot. 
 
 For 2WD, make sure to use `MOTOR1` and `MOTOR2`. Both Mecanum and 4WD use all 4 motors.
 
