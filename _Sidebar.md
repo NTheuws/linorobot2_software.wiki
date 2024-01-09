@@ -16,7 +16,7 @@
    * Gazebo simulation
    * RVIZ configuration
 * [Hardware installation](Hardware-installation) 
-   * Linux
+   * [Linux](Linux)
    * ROS2 and Linorobot2
 * Firmware
    * Robot settings
