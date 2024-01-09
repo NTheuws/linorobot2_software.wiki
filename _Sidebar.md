@@ -11,11 +11,6 @@
    * [Power source](Power-source)
    * [Robot body](Robot-body)
 * [Building the robot](https://github.com/NTheuws/linorobot2_software/wiki/Building-the-robot)
-   * Generic 2 in
-   * Generic 1 in
-   * BTS7960
-   * IMU
-   * System diagram
 * Install software
    * Linorobot2 package
    * Gazebo simulation
