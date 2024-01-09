@@ -1,6 +1,3 @@
-
-## Motors
-
 The motors will be powered through the motor drivers. There are no set requirements besides from them having encoders. Encoders allow the robot to  measure the rotations of the wheels and allows the positioning and wayfinding to be more accurate.
 
 Make sure the motor drivers can handle the amount of voltage and current the motors need.
