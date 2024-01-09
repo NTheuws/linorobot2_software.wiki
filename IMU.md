@@ -1,0 +1,8 @@
+The IMU (Inertial Measurement Unit) is responsible for measuring the speed and direction at which the robot is moving. Together with the motor encoders it'll calculate the current position of the robot.
+
+Supported IMUs:
+
+- GY-85
+- MPU6050
+- MPU9150
+- MPU9250
