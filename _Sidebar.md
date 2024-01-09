@@ -33,7 +33,7 @@
    * [Visualize URDF](Visualize-URDF)
 * Quick-start
    * [Booting robot](Booting-robot)
-   * [Controlling robot](Controlling-robot)
+   * [Controlling robot](Controlling-the-robot)
    * [Creating map](Creating-map)
    * [Autonomous navigation](Autonomous-navigation)
 * [Troubleshooting guide](Troubleshooting-guide)
