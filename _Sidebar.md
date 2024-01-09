@@ -36,7 +36,7 @@
    * Controlling robot
    * Creating map
    * Autonomous navigation
-* Troubleshooting guide
-* Developers
+* [Troubleshooting guide](Troubleshooting-guide)
+* [Developers](Developers)
 * [Useful Diagrams](Useful-diagrams)
-* Useful resources
+* [Useful resources](Useful-resources)
