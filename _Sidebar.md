@@ -24,7 +24,7 @@
    * [Motor check](Motor-check)
    * [Encoder check](Encoder-check)
    * [Create connection](Create-connection)
-* Upload firmware
+* [Upload firmware](Upload-firmware)
 * Testing robot
    * Driving around
    * IMU data
