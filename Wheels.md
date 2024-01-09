@@ -1,4 +1,4 @@
-The wheels that will be used depend on the type of robot you want to use. Here the available types and the amount of wheels required will be shown.
+The wheels that will be used depend on the type of robot you want to use. Here the available types and the amount of wheels required will be determined.
 
 ## Table of contents
 * [Robot types](#robot-types)
