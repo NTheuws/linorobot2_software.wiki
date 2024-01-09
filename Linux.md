@@ -1,3 +1,5 @@
+All software mentioned must be installed on the robot computer.
+
 First things first, you want to select a ROS2 distro. The versions that're currently supported are:
 * [Rolling](https://docs.ros.org/en/humble/Releases/Release-Rolling-Ridley.html)
 * [Humble](https://docs.ros.org/en/humble/Releases/Release-Humble-Hawksbill.html)
