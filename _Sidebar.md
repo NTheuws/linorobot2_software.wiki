@@ -15,7 +15,7 @@
    * [Linux](Linux)
    * [Linorobot2 package](Linorobot2-package)
    * [Gazebo simulation](Gazebo-simulation)
-   * [RVIZ configuration]
+   * [RVIZ configuration](RVIZ-configuration)
 * [Hardware installation](Hardware-installation) 
 * [Firmware](Firmware)
    * [Robot settings](Robot-settings)
