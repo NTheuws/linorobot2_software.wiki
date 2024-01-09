@@ -1,0 +1,1 @@
+The next few steps will dive into the configurations of the Linorobot2. The goal of this will be to make sure all the variables that'll have to be set, fit the robot you're creating. 
