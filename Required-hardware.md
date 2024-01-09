@@ -11,3 +11,5 @@ If you're planning on building a robot, you'll be requiring an amount of compone
 - [Power source](#9-battery)
 - [Robot body](#10-robot-body)
 - Connection cables
+
+Besides this, you'll be needing a laptop or computer which preferably uses Linux, this will be the host machine.
