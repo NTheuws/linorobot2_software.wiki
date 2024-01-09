@@ -17,9 +17,9 @@
    * Gazebo simulation
    * RVIZ configuration
 * [Hardware installation](Hardware-installation) 
-* Firmware
-   * Robot settings
-   * Pin assignment
+* [Firmware](Firmware)
+   * [Robot settings](Robot settings)
+   * [Pin assignment](Hardware pin assignment)
 * Calibration
    * Motor check
    * Encoder check
