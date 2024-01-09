@@ -18,8 +18,8 @@
    * RVIZ configuration
 * [Hardware installation](Hardware-installation) 
 * [Firmware](Firmware)
-   * [Robot settings](Robot settings)
-   * [Pin assignment](Hardware pin assignment)
+   * [Robot settings](Robot-settings)
+   * [Pin assignment](Hardware-pin-assignment)
 * Calibration
    * Motor check
    * Encoder check
