@@ -8,6 +8,6 @@ If you're planning on building a robot, you'll be requiring an amount of compone
 - [Depth sensor](#6-depth-sensor)
 - [Micro controller](#7-micro-controller)
 - [Robot computer](#8-robot-computer)
-- [Battery](#9-battery)
+- [Power source](#9-battery)
 - [Robot body](#10-robot-body)
 - Connection cables
