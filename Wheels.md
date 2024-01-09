@@ -1,6 +1,12 @@
-The wheels that will be used depend on the type of robot you want to use.
+The wheels that will be used depend on the type of robot you want to use. Here the available types and the amount of wheels required will be shown.
 
-[Robot types](#robot-types)
+## Table of contents
+* [Robot types](#robot-types)
+* [2 Wheel drive](#2-wheel-drive)
+* [4 Wheel drive](#4-wheel-drive)
+* [Mecanum](#mecanum)
+* [Orientation](#orientation)
+* [Required Amount](#required-amount)
 
 ## Robot types
 There are 3 different types of robots that're currently supported:
