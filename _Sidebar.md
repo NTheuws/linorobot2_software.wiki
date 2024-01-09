@@ -1,14 +1,15 @@
 * Introduction
 * [Required hardware](https://github.com/NTheuws/linorobot2_software/wiki/Required-hardware)
    * [Wheels](Wheels)
-   * Motor drivers
-   * IMU
-   * Laser sensor
-   * Depth sensor
-   * Micro controller
-   * Robot computer
-   * Battery
-   * Robot body
+   * [Motor drivers](Motor drivers)
+   * [Motors](Motors)
+   * [IMU](IMU)
+   * [Laser sensor](Laser sensor)
+   * [Depth sensor](Depth sensor)
+   * [Micro controller](Micro controller)
+   * [Robot computer](Robot computer)
+   * [Power source](Power source)
+   * [Robot body](Robot body)
 * [Building the robot](https://github.com/NTheuws/linorobot2_software/wiki/Building-the-robot)
    * Generic 2 in
    * Generic 1 in
