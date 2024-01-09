@@ -13,9 +13,9 @@
 * [Building the robot](https://github.com/NTheuws/linorobot2_software/wiki/Building-the-robot)
 * Software installation
    * [Linux](Linux)
-   * Linorobot2 package
-   * Gazebo simulation
-   * RVIZ configuration
+   * [Linorobot2 package](Linorobot2-package)
+   * [Gazebo simulation](Gazebo-simulation)
+   * [RVIZ configuration]
 * [Hardware installation](Hardware-installation) 
 * [Firmware](Firmware)
    * [Robot settings](Robot-settings)
@@ -38,4 +38,5 @@
    * Autonomous navigation
 * Troubleshooting guide
 * Developers
+* [Useful Diagrams](Useful-diagrams)
 * Useful resources
