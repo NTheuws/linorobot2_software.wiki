@@ -20,10 +20,10 @@
 * [Firmware](Firmware)
    * [Robot settings](Robot-settings)
    * [Pin assignment](Hardware-pin-assignment)
-* Calibration
-   * Motor check
-   * Encoder check
-   * Create connection
+* [Calibration](Calibration)
+   * [Motor check](Motor-check)
+   * [Encoder check](Encoder-check)
+   * [Create connection](Create-connection)
 * Upload firmware
 * Testing robot
    * Driving around
