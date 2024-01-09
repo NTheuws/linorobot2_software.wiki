@@ -1,4 +1,4 @@
-* Introduction
+* [Introduction](Introduction)
 * [Required hardware](https://github.com/NTheuws/linorobot2_software/wiki/Required-hardware)
    * [Wheels](Wheels)
    * [Motor drivers](Motor-drivers)
@@ -11,7 +11,7 @@
    * [Power source](Power-source)
    * [Robot body](Robot-body)
 * [Building the robot](https://github.com/NTheuws/linorobot2_software/wiki/Building-the-robot)
-* Software installation
+* [Software installation](Software-installation)
    * [Linux](Linux)
    * [Linorobot2 package](Linorobot2-package)
    * [Gazebo simulation](Gazebo-simulation)
