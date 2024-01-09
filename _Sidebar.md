@@ -32,10 +32,10 @@
    * [Define properties](Define-properties)
    * [Visualize URDF](Visualize-URDF)
 * Quick-start
-   * Booting robot
-   * Controlling robot
-   * Creating map
-   * Autonomous navigation
+   * [Booting robot](Booting-robot)
+   * [Controlling robot](Controlling-robot)
+   * [Creating map](Creating-map)
+   * [Autonomous navigation](Autonomous-navigation)
 * [Troubleshooting guide](Troubleshooting-guide)
 * [Developers](Developers)
 * [Useful Diagrams](Useful-diagrams)
