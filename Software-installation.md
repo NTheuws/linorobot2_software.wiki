@@ -1,0 +1,1 @@
+Now the robot has been built, or at the very least the robot computer is present, you can start getting the environment ready. The upcoming few steps are to get the OS, ROS2 and the Linorobot2 packages installed.
