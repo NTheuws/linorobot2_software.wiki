@@ -17,7 +17,6 @@
    * Gazebo simulation
    * RVIZ configuration
 * [Hardware installation](Hardware-installation) 
-   * ROS2 and Linorobot2
 * Firmware
    * Robot settings
    * Pin assignment
