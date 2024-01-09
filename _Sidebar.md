@@ -11,11 +11,11 @@
    * [Power source](Power-source)
    * [Robot body](Robot-body)
 * [Building the robot](https://github.com/NTheuws/linorobot2_software/wiki/Building-the-robot)
-* Install software
+* Installation software
    * Linorobot2 package
    * Gazebo simulation
    * RVIZ configuration
-* Install hardware 
+* [Installation hardware](Installation-hardware) 
    * Linux
    * ROS2 and Linorobot2
 * Firmware
