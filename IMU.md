@@ -1,4 +1,4 @@
-The IMU (Inertial Measurement Unit) is responsible for measuring the speed and direction at which the robot is moving. Together with the motor encoders it'll calculate the current position of the robot.
+The IMU (Inertial Measurement Unit) is responsible for measuring the speed and direction at which the robot is moving. Together with the motor encoders it'll calculate the current position of the robot. 
 
 Supported IMUs:
 
@@ -6,3 +6,6 @@ Supported IMUs:
 - MPU6050
 - MPU9150
 - MPU9250
+
+### Required amount
+A single IMU is required for the Linorobot2.
