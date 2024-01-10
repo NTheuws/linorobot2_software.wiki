@@ -28,3 +28,8 @@ Press Button/Move Joystick:
 - **Left Joystick Up/Down** - To drive the robot forward/reverse.
 - **Left Joystick Left/Right** - To strafe the robot to the left/right.
 - **Right Joystick Left/Right** - To rotate the robot CW/CCW.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Booting-the-robot">Booting robot</a></
+<p align="right"> Next step: <a href="Creating-a-map">Creating map</a></
