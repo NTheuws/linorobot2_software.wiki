@@ -13,3 +13,7 @@ If you're planning on building a robot, you'll be requiring an amount of compone
 - Connection cables
 
 Besides this, you'll be needing a laptop or computer which preferably uses Linux, this will be the host machine.
+
+<br>
+
+<p align="right"> Next step: <a href="Wheels">Wheels</a></
