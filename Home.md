@@ -6,7 +6,6 @@ This repository contains all things needed, from the hardware component list to 
 <img src="https://github.com/NTheuws/linorobot2_software/blob/humble/docs/linorobot2.gif" border="10"/>
 </p>
 
-An in-depth tutorial on all the steps required from scratch until the final product are described to make the process of creating your own Linorobot2 as easy as possible.
+### Getting started with your own Linorobot
 
-### Start creating your own Linorobot
-[Required hardware](Required-hardware)
+An in-depth tutorial on all the steps required from scratch until the final product is available to make the process of creating your own Linorobot2 as easy as possible. To get started go to [Required hardware](Required-hardware). From there on, you can take it step by step with the links provided in the bottom of each page. A table of contents will also be shown on the right in case you'd like to look around or get to where you left off faster.
