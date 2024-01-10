@@ -9,4 +9,4 @@ This repository contains all things needed, from the hardware component list to 
 An in-depth tutorial on all the steps required from scratch until the final product are described to make the process of creating your own Linorobot2 as easy as possible.
 
 ### Start creating your own Linorobot
--- 
+[Required hardware](Required-hardware)
