@@ -8,3 +8,8 @@ Make sure the motor drivers can handle the amount of voltage and current the mot
 * Mecanum: 4 motors.
 
 Make sure every motor has an encoder.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Motor-drivers">Motor drivers</a></
+<p align="right"> Next step: <a href="IMU">IMU</a></
