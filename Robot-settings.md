@@ -80,3 +80,8 @@ Constants' Meaning:
 - **PWM_BITS** - Number of bits in generating the PWM signal. You can use the default value if you're unsure what to put here. More info [here](https://www.pjrc.com/teensy/td_pulse.html).
 
 - **PWM_FREQUENCY** - Frequency of the PWM signals used to control the motor drivers. You can use the default value if you're unsure what to put here. More info [here](https://www.pjrc.com/teensy/td_pulse.html).
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Firmware">Firmware</a></
+<p align="right"> Next step: <a href="Pin-assignment">Pin assignment</a></
