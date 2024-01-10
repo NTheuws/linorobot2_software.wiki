@@ -25,3 +25,8 @@ Drive the robot manually until the robot has fully covered its area of operation
 
     cd linorobot2/linorobot2_navigation/maps
     ros2 run nav2_map_server map_saver_cli -f <map_name> --ros-args -p save_map_timeout:=10000.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Controlling-the-robot">Controlling robot</a></
+<p align="right"> Next step: <a href="Autonomous-navigation">Autonomous navigation</a></
