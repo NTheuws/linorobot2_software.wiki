@@ -33,3 +33,8 @@ Both the laser and the depth sensor are connected to the robot computer instead 
 There are 2 reference designs you can follow in building your robot. Including a minimal setup for a 5V powered robot and one with a more advanced setup that uses 19V. These can both be found in the [useful diagrams](Useful-diagrams).
 
 For bigger robots, you can add an emergency switch in between the motor drivers' power supply and motor drivers.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Robot-body">Robot body</a></
+<p align="right"> Next step: <a href="Software-installation">Software installation</a></
