@@ -1,4 +1,4 @@
-* [Introduction](Introduction-Linorobot2)
+* [Introduction](Home)
 * [Required hardware](Required-hardware)
    * [Wheels](Wheels)
    * [Motor drivers](Motor-drivers)
