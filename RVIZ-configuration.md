@@ -12,4 +12,4 @@ Install [linorobot2_viz](https://github.com/linorobot/linorobot2_viz) package to
 <br><br>
 ##
 <p align="left"> Previous step: <a href="Gazebo-simulation">Gazebo simulation</a></
-<p align="right"> Next step: <a href="Hardware-installtion">Hardware installation</a></
+<p align="right"> Next step: <a href="Hardware-installation">Hardware installation</a></
