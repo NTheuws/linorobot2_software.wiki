@@ -21,3 +21,8 @@ The same changes must be made on the host machine's <robot_type>.properties.urdf
 
     cd <host_machine_ws>
     colcon build
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="URDF">URDF</a></
+<p align="right"> Next step: <a href="Visualize-URDF">Visualize URDF</a></
