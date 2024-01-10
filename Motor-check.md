@@ -24,3 +24,8 @@ The wheels will spin one by one for 10 seconds from Motor1 to Motor4. Check if e
 
     cd linorobot2_hardware/calibration
     pio run --target upload -e <your_teensy_board>
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Calibration">Calibration</a></
+<p align="right"> Next step: <a href="Encoder-check">Encoder check</a></
