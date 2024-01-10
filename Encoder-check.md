@@ -17,3 +17,8 @@ Type `sample` and press the enter key. Verify if all encoder values are now **po
 ### Counts Per Revolution
 
 On the previous instruction where you check the encoder reads for each motor, you'll see that there's also COUNTS PER REVOLUTION values printed on the screen. If you have defined `MOTOR_OPERATING_VOLTAGE` and `MOTOR_POWER_MEASURED_VOLTAGE`, you can assign these values to `COUNTS_PER_REVX` constants in [lino_base_config.h](https://github.com/NTheuws/linorobot2_hardware/blob/master/config/lino_base_config.h#L55-L58) to have a more accurate model of the encoder.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Motor-check">Motor check</a></
+<p align="right"> Next step: <a href="Create-connection">Create connection</a></
