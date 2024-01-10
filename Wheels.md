@@ -50,7 +50,7 @@ Depending on the choice you'll be needing a different amount of wheels:
 * 4WD: 4 wheels.
 * Mecanum: 4 mecanum wheels. 
 
-<br><br><br>
+<br><br>
 ##
 <p align="left"> Previous step: <a href="Required-hardware">Required hardware</a></
 <p align="right"> Next step: <a href="Motor-drivers">Motor drivers</a></
