@@ -15,3 +15,7 @@ The motor drivers are configurable from the config file explained in the later p
 ### Required amount
 
 Some motor drivers are capable of using 2 motors instead of 1. If this is the case you'll only be needing 1 motor driver for 2WD and 2 motor drivers for mecanum/4WD. Otherwise you'll need 1 for each wheel excluding caster wheels (2WD).
+<br><br><br>
+##
+<p align="left"> Previous step: <a href="Wheels">Wheels</a></
+<p align="right"> Next step: <a href="Motors">Motors</a></
