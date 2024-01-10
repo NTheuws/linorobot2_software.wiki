@@ -41,3 +41,8 @@ depth_sensor:
 
 
 Alternatively, follow this [guide](./ROBOT_INSTALLATION.md) to do the installation manually.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Linux">Linux</a></
+<p align="right"> Next step: <a href="Gazebo-simulation">Gazebo simulation</a></
