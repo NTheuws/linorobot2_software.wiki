@@ -9,3 +9,8 @@ Supported IMUs:
 
 ### Required amount
 A single IMU is required for the Linorobot2.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Motors">Motors</a></
+<p align="right"> Next step: <a href="Laser-sensor">Laser sensor</a></
