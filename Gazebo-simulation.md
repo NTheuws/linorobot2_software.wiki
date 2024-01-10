@@ -23,3 +23,8 @@ Set LINOROBOT2_BASE env variable to the type of robot base used. Available env v
     source ~/.bashrc
 
 You can skip the next step (RVIZ configuration) since this package already contains the same RVIZ configurations to visualize the robot. 
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Linorobot2-package">Linorobot2 package</a></
+<p align="right"> Next step: <a href="RVIZ-configuration">RVIZ configuration</a></
