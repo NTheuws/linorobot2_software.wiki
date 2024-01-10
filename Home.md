@@ -6,7 +6,7 @@ This wiki contains all things needed, from the hardware component list to how to
 <img src="https://github.com/NTheuws/linorobot2_software/blob/humble/docs/linorobot2.gif" border="10"/>
 </p>
 
-This project contains 2 repositories, one which has all the [software](https://github.com/NTheuws/linorobot2_software) and the other with the [hardware](https://github.com/NTheuws/linorobot2_hardware).
+This project contains 2 repositories, one which has all the [software](https://github.com/NTheuws/linorobot2_software)- and the other with the [hardware](https://github.com/NTheuws/linorobot2_hardware) packages.
 
 ### Getting started with your own Linorobot
 
