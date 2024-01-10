@@ -34,3 +34,7 @@ and copy the file to /etc/udev/rules.d :
 
     sudo apt install screen
 
+<br><br>
+##
+<p align="left"> Previous step: <a href="RVIZ-configuration">RVIZ configuration</a></
+<p align="right"> Next step: <a href="Firmware">Firmware</a></
