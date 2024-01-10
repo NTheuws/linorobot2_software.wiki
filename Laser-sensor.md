@@ -16,3 +16,8 @@ Sensors marked with an asterisk are depth sensors. If a depth sensor is used as 
 
 ### Required amount
 A single Laser sensor is required for the Linorobot2. 
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="IMU">IMU</a></
+<p align="right"> Next step: <a href="Depth-sensor">Depth sensor</a></
