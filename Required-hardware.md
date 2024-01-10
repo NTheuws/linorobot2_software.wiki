@@ -14,7 +14,7 @@ If you're planning on building a robot, you'll be requiring an amount of compone
 
 Besides this, you'll be needing a laptop or computer which preferably uses Linux, this will be the host machine.
 
-<br><br><br>
+<br><br>
 ##
 <p align="left"> Previous step: <a href="Home">Introduction</a></
 <p align="right"> Next step: <a href="Wheels">Wheels</a></
