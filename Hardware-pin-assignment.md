@@ -64,3 +64,8 @@ Constants' Meaning:
 - **MOTORX_IN_B** - Microcontroller pin that is connected to one of the motor driver's direction pins. This pin is usually labelled as DIRB or DIR2 pin on the motor driver board. On BTS7960 driver, this is one of the two PWM pins connected to the driver (RPWM/LPWM).
 
 - **MOTORX_INV** - Flag used to invert the direction of the motor. More on that later.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Robot-settings">Robot settings</a></
+<p align="right"> Next step: <a href="Calibration">Calibration</a></
