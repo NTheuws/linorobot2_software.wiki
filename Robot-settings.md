@@ -84,4 +84,4 @@ Constants' Meaning:
 <br><br>
 ##
 <p align="left"> Previous step: <a href="Firmware">Firmware</a></
-<p align="right"> Next step: <a href="Hardware-in-assignment">Pin assignment</a></
+<p align="right"> Next step: <a href="Hardware-pin-assignment">Pin assignment</a></
