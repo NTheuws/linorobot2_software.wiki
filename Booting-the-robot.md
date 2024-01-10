@@ -26,3 +26,8 @@ The agent needs a few seconds to get reconnected (less than 30 seconds). Unplug 
     ros2 launch linorobot2_gazebo gazebo.launch.py
 
 linorobot2_bringup.launch.py or gazebo.launch.py must always be run on a separate terminal before creating a map or robot navigation when working on a real robot or gazebo simulation respectively.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Quick-start">Quick start</a></
+<p align="right"> Next step: <a href="Controlling-the-robot">Controlling robot</a></
