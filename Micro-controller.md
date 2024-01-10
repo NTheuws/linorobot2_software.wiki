@@ -10,3 +10,8 @@ The ones that're supported are:
 
 ### Required amount
 The Linorobot2 uses a singular Teensy board.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Depth-sensor">Depth sensor</a></
+<p align="right"> Next step: <a href="Robot-computer">Robot computer</a></
