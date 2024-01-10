@@ -3,3 +3,8 @@ After hardware's firmware is in it's place, we can start calibrating the robot. 
 At the end of the calibration, you'll have ensured the wheels, motors and motor drivers are properly connected and functioning as they should.
 
 Before continuing any further than this make sure the robot has been fully assembled.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Hardware-pin-assignment">Pin assignment</a></
+<p align="right"> Next step: <a href="Motor-check">Motor check</a></
