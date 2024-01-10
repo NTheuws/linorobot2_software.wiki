@@ -15,3 +15,8 @@ The options that're supported are as follows:
 The Linorobot2 will require 1 depth sensor. 
 
 In case you're using a depth sensor as laser sensor it still doesn't replace the need for both.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Laser-sensor">Laser sensor</a></
+<p align="right"> Next step: <a href="Micro-controller">Micro controller</a></
