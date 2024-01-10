@@ -11,3 +11,8 @@ Go to the page of the one you want to use. Go to supported platforms and select 
 An example of this would be: The ROS2 distro Humble with the platform Ubuntu 22.04 (Jammy).
 
 Download and install preferably the server file onto the robot computer. The server file doesn't have the GUI included, which saves a lot of memory usage.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Software-installation">Software installation</a></
+<p align="right"> Next step: <a href="Linorobot2-package">Linorobot2 package</a></
