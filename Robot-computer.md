@@ -10,3 +10,8 @@ The ones that're supported are:
 
 ### Required amount
 The Linorobot2 only uses a singular robot computer.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Micro-controller">Micro controller</a></
+<p align="right"> Next step: <a href="Power-source">Power source</a></
