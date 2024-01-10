@@ -12,3 +12,8 @@ Optional parameters for simulation on host machine:
 The `rviz` argument on description.launch.py won't work on headless setup but you can visualize the robot remotely from the host machine:
 
     ros2 launch linorobot2_viz robot_model.launch.py
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Define-properties">Define properties</a></
+<p align="right"> Next step: <a href="Quick-start">Quick start</a></
