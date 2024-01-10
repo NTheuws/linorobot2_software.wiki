@@ -15,3 +15,8 @@ Run:
 
     cd linorobot2_hardware/firmware
     pio run --target upload -e <your_teensy_board>
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Create-connection">Create connection<a></
+<p align="right"> Next step: <a href="Testing-robot">Testing robot</a></
