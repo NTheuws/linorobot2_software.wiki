@@ -11,3 +11,8 @@ There's also a posibility to add a power switch to the robot, this is recommende
 
 ### Required amount
 The robot only needs a single power source, however, multiple can be used. In case you're using a different voltage for the wheels than the micro controller/robot computer it is optional to give each their own power source.
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Robot-computer">Robot computer</a></
+<p align="right"> Next step: <a href="Robot-body">Robot body</a></
