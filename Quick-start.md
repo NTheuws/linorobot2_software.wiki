@@ -4,3 +4,8 @@ After everything is prepared and functioning it's time to get to the finished pr
 * [Control the robot](Controlling-the-robot)
 * [Create a map](Creating-a-map)
 * [Let the robot drive autonomously](Autonomous-navigation)
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Visualize-URDF">Visualize URDF</a></
+<p align="right"> Next step: <a href="Booting-the-robot">Booting robot</a></
