@@ -9,3 +9,7 @@ Motor driver connection diagrams
 
 IMU connection
 * GY-85: https://github.com/NTheuws/linorobot2_hardware/blob/rolling/docs/imu_connection.png
+
+Linorobot2 Architecture
+* Launch files: https://github.com/NTheuws/linorobot2_software/blob/humble/docs/linorobot2_launchfiles.png
+* Micro controller: https://github.com/NTheuws/linorobot2_software/blob/humble/docs/microcontroller_architecture.png
