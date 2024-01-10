@@ -8,5 +8,5 @@ Every robot only needs one body.
 
 <br><br>
 ##
-<p align="left"> Previous step: <a href="Building-the-robot">Building the robot</a></
-<p align="right"> Next step: <a href="Power-source">Power source</a></
+<p align="left"> Previous step: <a href="Power-source">Power source</a></
+<p align="right"> Next step: <a href="Building-the-robot">Building the robot</a></
