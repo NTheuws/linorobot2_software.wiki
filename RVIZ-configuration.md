@@ -8,3 +8,8 @@ Install [linorobot2_viz](https://github.com/linorobot/linorobot2_viz) package to
     rosdep update && rosdep install --from-path src --ignore-src -y 
     colcon build
     source install/setup.bash
+
+<br><br>
+##
+<p align="left"> Previous step: <a href="Gazebo-simulation">Gazebo simulation</a></
+<p align="right"> Next step: <a href="Wheels">Wheels</a></
