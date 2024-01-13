@@ -37,6 +37,6 @@
    * [Creating map](Creating-a-map)
    * [Autonomous navigation](Autonomous-navigation)
 * [Troubleshooting guide](Troubleshooting-guide)
-* [Developers](Developers)
+* [Developer information](Developers)
 * [Useful Diagrams](Useful-diagrams)
 * [Useful resources](Useful-resources)
