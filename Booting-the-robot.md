@@ -1,4 +1,4 @@
-There are 2 options when it comes to booting the robot, pick the one that applies for you:
+There are 2 options when it comes to booting the robot, pick the one that applies to you:
 1. [Using a real robot](#1-using-a-real-robot)
 1. [Using gazebo, a simulated robot](#2-using-gazebo)
 
