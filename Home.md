@@ -12,4 +12,6 @@ This project contains 2 repositories, one which has all the [software](https://g
 
 An in-depth tutorial on all the steps required from scratch until the final product is available to make the process of creating your own Linorobot2 as easy as possible. To get started go to [Required hardware](Required-hardware). From there on, you can take it step by step with the links provided in the bottom of each page. A table of contents will also be shown on the right in case you'd like to look around or get to where you left off faster.
 
+### Tested setup
 
+The Linorobot2 package offers different options for each hardware component. The developer has tested the available hardware before, but during the building and testing only 1 setup has been used by the Lectorate. More about the details of this robot can be found on the [tested setup](Tested-setup) page.
